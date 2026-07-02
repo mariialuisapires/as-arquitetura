@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "hzf++IiIMVMq3cGWLWo4hZxzq3yBEJFi4Dv4QHaHtlA=",
+  "Source": "OmoriRelay.Server",
+  "BasePath": "_content/OmoriRelay.Server",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
